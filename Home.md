@@ -2,62 +2,71 @@
 
 Welcome to the **Social Media Manager** documentation hub by **ANM Labs**.
 
-This Wiki provides public, high-level documentation about the platform, its capabilities, and how users, partners, and developers can engage with it.  
-All content here is **marketing-safe** and does **not expose proprietary implementation details**.
+This Wiki provides a clear, high-level view of the platform, its capabilities, and how creators, teams, partners, and developers can engage with it.  
+All content here is **public, marketing-safe**, and intentionally avoids exposing proprietary implementation details.
 
 ---
 
-## 🚀 Getting Started
-Start here if you are new to Social Media Manager.
+## 🚀 What Is Social Media Manager?
 
-- 👉 **Getting Started**
-- 👉 **Platform Overview**
+**Social Media Manager** is an AI-powered platform designed to help individuals and organizations plan, create, organize, and manage social media content efficiently.
 
----
-
-## 🧠 Platform Capabilities
-Learn what the platform offers and how it helps creators and teams.
-
-- 🤖 **AI Capabilities**
-- 🗂 **Content & Workflow Management**
-- 💳 **Pricing & Tiers**
+It combines intelligent content tools with structured workflows and subscription-based access to support consistent, scalable content creation.
 
 ---
 
-## 🔐 Security & Legal
-Understand how trust, security, and intellectual property are handled.
+## 🧠 Platform at a Glance
 
-- 🔐 **Security & Trust**
-- ⚖️ **License & Intellectual Property**
+The platform is built around a few core ideas:
+
+- AI-assisted content creation
+- Clear and structured workflows
+- Tier-based usage and access control
+- Secure, cloud-native architecture
+- Designed for growth and collaboration
+
+---
+
+## 🧩 Core Capabilities
+
+- 🤖 **AI Capabilities** – rewrite, summarize, and optimize content  
+- 🗂 **Content & Workflow Management** – organize content from idea to publish-ready  
+- 💳 **Pricing & Tiers** – flexible plans for different needs  
+- 🔐 **Security & Trust** – responsible design and data protection  
 
 ---
 
 ## 🧑‍💻 Developers & Partners
-Information for developers, partners, and technical evaluators.
 
-- 👋 **Developer Onboarding**
-- 🔑 **Request Developer Documentation Access**
+Social Media Manager provides **private developer documentation** for approved developers, partners, and technical evaluators.
 
-> Developer documentation is private and shared as **read-only access** upon approval.
+- Developer documentation is **read-only**
+- Source code is **not shared**
+- Access is granted upon review
 
----
-
-## 🚀 Platform Growth
-See where Social Media Manager is heading.
-
-- 🗺 **Product Roadmap**
+See **Developer Onboarding** to learn more.
 
 ---
 
-## 🏢 About
-Learn more about the company behind the platform.
+## ⚖️ Legal & Intellectual Property
 
-- 🏢 **About ANM Labs**
+Social Media Manager is a **proprietary platform** owned by **ANM Labs**.
+
+All application code, documentation, AI systems, designs, and workflows are protected intellectual property.  
+Usage terms are defined in the repository **LICENSE**.
+
+---
+
+## 🏢 About ANM Labs
+
+**ANM Labs** builds scalable digital systems focused on automation, AI, and modern SaaS architecture.
+
+Our work emphasizes clarity, security, and long-term sustainability.
 
 ---
 
 ## 🏁 Final Note
 
-This Wiki is designed to provide transparency and clarity — without exposing proprietary code or internal logic.
+This documentation is designed to provide transparency and understanding — without exposing internal code or implementation details.
 
-For partnership or access requests, please contact **ANM Labs**.
+For partnership, licensing, or access requests, please contact **ANM Labs**.
