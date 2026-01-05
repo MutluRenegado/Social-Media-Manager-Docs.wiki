@@ -2,14 +2,13 @@
 
 Welcome to the **Social Media Manager** documentation hub by **ANM Labs**.
 
-This Wiki provides an overview of the platform, its capabilities, and how creators, teams, and partners can work with it.  
-The content here is **public, high-level, and safe to share**.
+This Wiki provides public, high-level documentation about the platform, its capabilities, and how users, partners, and developers can engage with it.  
+All content here is **marketing-safe** and does **not expose proprietary implementation details**.
 
 ---
 
 ## 🚀 Getting Started
-
-New to Social Media Manager? Start here to understand what the platform does and how it helps you.
+Start here if you are new to Social Media Manager.
 
 - 👉 **Getting Started**
 - 👉 **Platform Overview**
@@ -17,8 +16,7 @@ New to Social Media Manager? Start here to understand what the platform does and
 ---
 
 ## 🧠 Platform Capabilities
-
-Learn about the core systems and features that power Social Media Manager.
+Learn what the platform offers and how it helps creators and teams.
 
 - 🤖 **AI Capabilities**
 - 🗂 **Content & Workflow Management**
@@ -26,9 +24,8 @@ Learn about the core systems and features that power Social Media Manager.
 
 ---
 
-## 🔐 Security & Trust
-
-Understand how Social Media Manager approaches security, reliability, and responsible platform design.
+## 🔐 Security & Legal
+Understand how trust, security, and intellectual property are handled.
 
 - 🔐 **Security & Trust**
 - ⚖️ **License & Intellectual Property**
@@ -36,37 +33,31 @@ Understand how Social Media Manager approaches security, reliability, and respon
 ---
 
 ## 🧑‍💻 Developers & Partners
-
 Information for developers, partners, and technical evaluators.
 
 - 👋 **Developer Onboarding**
 - 🔑 **Request Developer Documentation Access**
 
-> Developer documentation is shared privately and provided as **read-only access** upon approval.
+> Developer documentation is private and shared as **read-only access** upon approval.
 
 ---
 
 ## 🚀 Platform Growth
+See where Social Media Manager is heading.
 
-Learn where the platform is heading and how it continues to evolve.
-
-- 🗺️ **Product Roadmap**
-- 📢 **Announcements & Updates**
+- 🗺 **Product Roadmap**
 
 ---
 
 ## 🏢 About
+Learn more about the company behind the platform.
 
-- 👤 **About ANM Labs**
-- 📄 **Legal & License**
+- 🏢 **About ANM Labs**
 
 ---
 
 ## 🏁 Final Note
 
-This Wiki is designed to provide transparency and clarity — without exposing proprietary implementation details.
+This Wiki is designed to provide transparency and clarity — without exposing proprietary code or internal logic.
 
-For additional information or partnership inquiries, please contact **ANM Labs**.
-
-— **ANM Labs**  
-*Mutlu Akgün — Building scalable digital systems & content.*
+For partnership or access requests, please contact **ANM Labs**.
